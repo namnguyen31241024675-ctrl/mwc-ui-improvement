@@ -1,0 +1,16 @@
+@using System.Linq
+@using _31241024675_NguyenThanhNam.Extensions
+@using _31241024675_NguyenThanhNam.Models
+
+@{
+    var cart = Context.Session.Get<HoaDon>("HoaDon");
+    var quantity = cart?.ChiTietHoaDons?.Sum(item => item.SoLuong) ?? 0;
+    var total = cart?.TongTien ?? 0m;
+}
+
+<li class="nav-item">
+    <a class="nav-link text-dark"
+       asp-area="" asp-controller="Movies" asp-action="Cart">
+        Giỏ hàng của bạn: @quantity sản phẩm, @(total.ToString("N0")) đ
+    </a>
+</li>

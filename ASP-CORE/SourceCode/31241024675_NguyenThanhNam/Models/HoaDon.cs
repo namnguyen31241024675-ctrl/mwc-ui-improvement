@@ -17,4 +17,15 @@ public class HoaDon
     public DateTime NgayLap { get; set; } = DateTime.Now;
 
     public int? MaKhachHang { get; set; }
+    [StringLength(100)]
+    public string? ShippingName { get; set; }
+
+    [StringLength(300)]
+    public string? ShippingAddress { get; set; }
+
+    [StringLength(20)]
+    public string? ShippingPhone { get; set; }
+
+    [StringLength(200)]
+    public string? ShippingEmail { get; set; }
 }

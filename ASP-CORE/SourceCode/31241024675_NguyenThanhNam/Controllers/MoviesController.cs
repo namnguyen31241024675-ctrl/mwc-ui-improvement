@@ -378,7 +378,13 @@ public class MoviesController : Controller
             return View(detail);
         }
 
-        var order = new HoaDon();
+        var order = new HoaDon
+        {
+            ShippingName = detail.Name,
+            ShippingAddress = detail.Address,
+            ShippingPhone = detail.Mobile,
+            ShippingEmail = detail.Email
+        };
         var body = new StringBuilder();
 
         body.AppendLine($"Khách hàng: {detail.Name}");
