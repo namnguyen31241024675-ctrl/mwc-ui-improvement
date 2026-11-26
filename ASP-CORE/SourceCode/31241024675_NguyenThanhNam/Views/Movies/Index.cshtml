@@ -1,0 +1,56 @@
+@model IEnumerable<_31241024675_NguyenThanhNam.Models.Movie>
+
+@{
+    ViewData["Title"] = "Danh sách phim";
+}
+
+<h1>Danh sách phim</h1>
+<p>31241024675 - Nguyễn Thanh Nam</p>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">Thêm phim</a>
+    <a asp-controller="Genres" asp-action="Index" class="btn btn-outline-secondary">Quản lý thể loại</a>
+</p>
+
+<div class="row">
+    @foreach (var item in Model)
+    {
+        <div class="col-md-4 mb-4">
+            <div class="card h-100">
+                <img src="@item.PicturePath" alt="@item.Title" class="card-img-top"
+                     style="height: 280px; object-fit: contain;" />
+
+                <div class="card-body">
+                    <h2 class="h5">@item.Title</h2>
+                    <p>@item.Summary</p>
+                    <p>
+                        Thể loại
+                        <strong>@item.GenreObj?.Name</strong>
+                    </p>
+                    <p>
+                        Ngày phát hành
+                        @item.ReleaseDate.ToString("dd/MM/yyyy")
+                    </p>
+                    <p>Xếp hạng @item.Rated / 5</p>
+                    <p class="fw-bold">
+                        @item.Price.ToString("N0") đ
+                    </p>
+                </div>
+
+                <div class="card-footer">
+                    <form asp-action="AddToCart" method="post" class="mb-2">
+                        <input type="hidden" name="id" value="@item.ID" />
+                        <button type="submit" class="btn btn-success">
+                            Mua
+                        </button>
+                    </form>
+                    <a asp-action="Edit" asp-route-id="@item.ID" class="btn btn-sm btn-outline-primary">Sửa</a>
+                    <a asp-action="Details" asp-route-id="@item.ID" class="btn btn-sm btn-outline-secondary">
+                        Chi tiết
+                    </a>
+                    <a asp-action="Delete" asp-route-id="@item.ID" class="btn btn-sm btn-outline-danger">Xóa</a>
+                </div>
+            </div>
+        </div>
+    }
+</div>

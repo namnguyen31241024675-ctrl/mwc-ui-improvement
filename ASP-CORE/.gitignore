@@ -1,0 +1,19 @@
+# Build / publish
+bin/
+obj/
+publish/
+*.zip
+
+# Cau hinh that (chua mat khau SQL, App Password)
+appsettings.json
+appsettings.Production.json
+!appsettings.example.json
+
+# CSDL SQLite cu cua template (khong dung, da chuyen sang SQL Server)
+app.db
+
+# File tam cua editor / he dieu hanh
+.vs/
+*.user
+Thumbs.db
+.DS_Store

@@ -1,0 +1,58 @@
+DANH SACH ANH MINH CHUNG - Nam Movie Store (31241024675)
+
+Hinh_6.2_Tao_The_Loai_HanhDong.png     Tao the loai Hanh Dong
+Hinh_6.2_Tao_The_Loai_HoatHinh.png     Tao the loai Hoat Hinh
+Hinh_6.2_Danh_Sach_The_Loai.png        Danh sach 3 the loai
+Hinh_7.3_Form_Create.png               Form them phim "Thanh pho ngay mai" (anh chinh)
+Hinh_7.3_Form_Create_2/3/4_*.png       Form them 3 phim con lai (du phong)
+Hinh_7.6_Danh_Sach_Phim.png            Danh sach 5 phim, co thanh dia chi localhost
+Hinh_Sua_Phim_Truoc_Khi_Sua.png        Danh sach phim truoc khi sua (Chu meo 45.000 d)
+Hinh_Sua_Phim.png                      Trang Chinh sua phim (gia 47000)
+Hinh_Sua_Phim_Ket_Qua.png              Ket qua sau khi sua (47.000 d)
+Hinh_Xoa_Phim.png                      Trang xac nhan xoa phim
+Hinh_8.4_Gio_Hang.png                  Gio hang 1 phim, so luong 2
+Hinh_8.4_Gio_Hang_Nhieu_San_Pham.png   Gio hang 2 phim, tong 290.000 d
+Hinh_8.9_Xoa_Khoi_Gio.png              Gio hang sau khi xoa 1 dong
+Hinh_9.2_Checkout.png                  Form dat hang (da che dia chi, SDT, email)
+Hinh_9.3_Thanks.png                    Dat hang thanh cong, don #4
+Hinh_9.4_Email.png                     Email xac nhan don #4 (da che)
+Hinh_9.4_Email_Don_3.png               Email xac nhan don #3 (da che, du phong)
+Hinh_9.5_Footer_MSSV.png               Footer co MSSV va ho ten
+Hinh_10.7_Web_Online.png               Web tren somee.com du 5 phim
+Hinh_Loi_Email_Somee.png               Don #5 tren Somee khong gui duoc email (muc Kho khan)
+
+CON THIEU: 2.1, 2.4, 3.x, 4.x, 5.x, code (D), CSDL (E), trang Somee (F),
+email gui thanh cong tren web online, repo GitHub Public.
+
+=== BO SUNG TU Ban_giao_Nam_Movie_Store_1.zip ===
+Hinh_1.1_Kiem_Tra_DotNet.png                 dotnet --version, --list-sdks
+Hinh_2.2_DevCerts_Nullable.png               dev-certs https --trust + csproj Nullable disable (dung cho 2.2 va 2.3)
+Hinh_2.3_Welcome.png                         Trang Welcome localhost:7036
+Hinh_2.4_UseSqlServer.png                    Program.cs dong UseSqlServer
+Hinh_4.2_4.3_Migration_InitialCreate.png     Migrations InitialCreate + database update
+Hinh_5.1_4.7_NewFile_Models_AspNetUsers.png  Menu New File o Models + du lieu AspNetUsers
+Hinh_5.2_ApplicationDbContext.png            DbSet Movies, Genres
+Hinh_5.3_Scaffold_MoviesController.png       Lenh scaffold MoviesController
+Hinh_5.5_Migration_Movie_Genres.png          CreateTable Genres/Movies
+Hinh_5.7_Movies_Index_Ban_Dau.png            Trang /Movies sau scaffold
+Hinh_5.8_MapControllerRoute.png              controller=Movies
+Hinh_6.1_Scaffold_GenresController.png       Lenh scaffold GenresController
+Hinh_6.2_Tao_The_Loai_VienTuong.png / Danh_Sach_1_The_Loai.png
+Hinh_7.1_No_Image.png                        wwwroot/images/no-image.jpg
+Hinh_7.3_Form_Create_1_HanhTrinh.png         Form them phim dau tien
+Hinh_7.6_Phim_Dau_Tien_50000/_Sau_Sua_55000  Truoc/sau khi sua gia
+Hinh_8.1_DbContext_HoaDon_Migration.png      DbSet HoaDons, ChiTietHoaDons + migration
+Hinh_8.3_SessionExtensions.png
+Hinh_8.4_Gio_Hang_Lan_Dau.png / Hinh_8.9_Gio_Hang_Trong.png
+Hinh_9.x_Views_Checkout_Migration.png        Checkout.cshtml, CheckoutCompleted.cshtml
+Hinh_9.4_CSDL_Bang_HoaDons_ChiTiet.png       Danh sach bang + du lieu HoaDons, ChiTietHoaDons
+Hinh_9.5_Footer_MSSV_Ban_Dau.png
+Hinh_10.1_Dotnet_Publish.png
+Hinh_10.3_Somee_Summary.png                  Trang Summary website (126/150 MB)
+Hinh_10.5_Somee_File_Manager_Publish_Zip.png
+Hinh_10.6_Somee_File_Manager.png
+Hinh_Kho_Khan_*.png (3 anh)                  Het dung luong, publish 88MB, upload that bai
+
+KHONG DUA VAO: anh CSV Codex (181040) - khong can cho bao cao.
+CON THIEU SAU KHI GOP: 2.1, 3.1-3.4, 4.1, 4.4-4.6, 7.2, bang Movies/Genres/ShippingDetails (Select Top 1000),
+email gui thanh cong tren web online, 9.1, repo GitHub Public.

@@ -1,0 +1,5 @@
+[NuGet Manager] [Info]   GET https://api.nuget.org/v3/registration5-gz-semver2/dotnet-aspnet-codegenerator/index.json
+[NuGet Manager] [Info]   OK https://api.nuget.org/v3/registration5-gz-semver2/dotnet-aspnet-codegenerator/index.json 421ms
+[NuGet Manager] [Info]   GET https://api.nuget.org/v3/registration5-gz-semver2/dotnet-aspnet-codegenerator/page/0.0.1-alpha/6.0.4.json
+[NuGet Manager] [Info]   OK https://api.nuget.org/v3/registration5-gz-semver2/dotnet-aspnet-codegenerator/page/0.0.1-alpha/6.0.4.json 246ms
+Unhandled exception: There is not enough space on the disk.

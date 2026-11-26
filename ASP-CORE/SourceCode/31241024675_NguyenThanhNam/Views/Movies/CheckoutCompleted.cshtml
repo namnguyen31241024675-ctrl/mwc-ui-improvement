@@ -1,0 +1,28 @@
+@{
+    ViewData["Title"] = "Đặt hàng thành công";
+}
+
+<h1>Đặt hàng thành công</h1>
+@if (TempData["EmailWarning"] != null)
+{
+    <div class="alert alert-warning">
+        @TempData["EmailWarning"]
+    </div>
+}
+<div class="alert alert-success">
+    Cảm ơn bạn đã đặt hàng!
+</div>
+
+<p>Đơn hàng của bạn đã được ghi nhận.</p>
+
+@if (TempData["OrderId"] != null)
+{
+    <p>
+        Mã đơn hàng
+        <strong>@TempData["OrderId"]</strong>
+    </p>
+}
+
+<a asp-action="Index" class="btn btn-primary">
+    Tiếp tục chọn phim
+</a>

@@ -1,0 +1,118 @@
+@model _31241024675_NguyenThanhNam.Models.Movie
+
+@{
+    ViewData["Title"] = "Chỉnh sửa phim";
+}
+
+<h1>Chỉnh sửa phim</h1>
+
+<div class="row">
+    <div class="col-md-6">
+        <form asp-action="Edit"
+              asp-route-id="@Model.ID"
+              method="post"
+              enctype="multipart/form-data">
+
+            <input type="hidden" asp-for="ID" />
+
+            <div asp-validation-summary="All"
+                 class="text-danger"></div>
+
+            <div class="mb-3">
+                <label asp-for="Title" class="form-label"></label>
+                <input asp-for="Title" class="form-control" />
+                <span asp-validation-for="Title"
+                      class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Summary" class="form-label"></label>
+                <textarea asp-for="Summary"
+                          class="form-control"></textarea>
+                <span asp-validation-for="Summary"
+                      class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="ReleaseDate" class="form-label"></label>
+                <input asp-for="ReleaseDate" class="form-control" />
+                <span asp-validation-for="ReleaseDate"
+                      class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Genre" class="form-label">
+                    ID thể loại để kiểm tra
+                </label>
+                <input asp-for="Genre" class="form-control" />
+                <span asp-validation-for="Genre"
+                      class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="GenreID" class="form-label">
+                    Thể loại phim
+                </label>
+                <select asp-for="GenreID"
+                        class="form-select"
+                        asp-items="ViewBag.GenreID">
+                    <option value="">-- Chọn thể loại --</option>
+                </select>
+                <span asp-validation-for="GenreID"
+                      class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Price" class="form-label"></label>
+                <input asp-for="Price" class="form-control" />
+                <span asp-validation-for="Price"
+                      class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Rated" class="form-label"></label>
+                <input asp-for="Rated" class="form-control" />
+                <span asp-validation-for="Rated"
+                      class="text-danger"></span>
+            </div>
+
+            @if (!string.IsNullOrEmpty(Model.PicturePath))
+            {
+                <div class="mb-3">
+                    <p>Ảnh hiện tại</p>
+                    <img src="@Model.PicturePath"
+                         alt="@Model.Title"
+                         style="max-width: 200px; height: auto;" />
+                </div>
+            }
+
+            <div class="mb-3">
+                <label asp-for="PictureUpload" class="form-label">
+                    Chọn ảnh mới
+                </label>
+                <input asp-for="PictureUpload"
+                       type="file"
+                       accept=".jpg,.jpeg,.png,.webp"
+                       class="form-control" />
+                <span asp-validation-for="PictureUpload"
+                      class="text-danger"></span>
+                <div class="form-text">
+                    Để trống để giữ ảnh hiện tại.
+                </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary">
+                Lưu thay đổi
+            </button>
+            <a asp-action="Index" class="btn btn-secondary">
+                Quay lại danh sách
+            </a>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}
